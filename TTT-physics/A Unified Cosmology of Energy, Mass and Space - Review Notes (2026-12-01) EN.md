@@ -43,3 +43,7 @@ Terms: 質 = "quality" (number of elements), 量 = "quantity" (lattice-line ener
 
 - Revision A has been applied in the 2nd edition (Japanese and English).
 - Each item in B will be appended to these notes once judged (correct / incorrect / unknown).
+
+## Addendum (2026-12-01)
+
+- Published on Zenodo: DOI [10.5281/zenodo.24713051](https://doi.org/10.5281/zenodo.24713051) (Japanese main text v2 and review notes, with their English translations).
