@@ -85,7 +85,8 @@ $$3,\quad 4,\quad 6,\quad 7,\quad 8,\quad 12,\qquad \text{正四面体の外接�
 
 **文書**
 
-- [宇宙創成論・まとめ（2026-12-20）](<./TTT-physics/宇宙創成論・まとめ（2026-12-20）.md>)
+- [宇宙創成論・まとめ（2026-12-20）](<./TTT-physics/宇宙創成論・まとめ（2026-12-20）.md>) — 日本語版（原文）
+- [Cosmogenesis in TTT — A Summary (2026-12-20)](<./TTT-physics/Cosmogenesis in TTT - Summary (2026-12-20) EN.md>) — 英語版
 
 ## 使い方 - 間違いを育てる
 
